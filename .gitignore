@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+*.user
+*.db
+
+# Node / Angular / React (li useremo più avanti)
+node_modules/
+dist/
+.angular/
+
+# IDE
+.vscode/
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Log
+*.log
